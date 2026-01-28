@@ -1,0 +1,8 @@
+2026-01-07 21:15:34 WARN  [http-nio-8080-exec-6] org.hibernate.orm.jdbc.error - HHH000247: ErrorCode: 0, SQLState: 22001
+2026-01-07 21:15:34 WARN  [http-nio-8080-exec-6] org.hibernate.orm.jdbc.error - ERROR: value too long for type character varying(255)
+2026-01-07 21:15:42 ERROR [http-nio-8080-exec-6] c.e.logging.service.OrderService - Error at the time placing the ordercould not execute statement [ERROR: value too long for type character varying(255)] [insert into order_details (delivery_address,payment_mode,product_id,quantity,status,user_name) values (?,?,?,?,?,?)]; SQL [insert into order_details (delivery_address,payment_mode,product_id,quantity,status,user_name) values (?,?,?,?,?,?)]
+2026-01-07 21:15:42 INFO  [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-07 21:15:42 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-07 21:15:42 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-07 21:15:42 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-07 21:15:42 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

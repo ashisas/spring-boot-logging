@@ -1,0 +1,6 @@
+2026-01-06 23:58:30 INFO  [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-06 23:58:30 INFO  [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-06 23:58:30 INFO  [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-01-06 23:58:30 WARN  [http-nio-8080-exec-2] org.hibernate.orm.jdbc.error - HHH000247: ErrorCode: 0, SQLState: 22001
+2026-01-06 23:58:30 WARN  [http-nio-8080-exec-2] org.hibernate.orm.jdbc.error - ERROR: value too long for type character varying(255)
+2026-01-06 23:58:30 ERROR [http-nio-8080-exec-2] c.e.logging.service.OrderService - Error at the time placing the ordercould not execute statement [ERROR: value too long for type character varying(255)] [insert into order_details (delivery_address,payment_mode,product_id,quantity,status,user_name) values (?,?,?,?,?,?)]; SQL [insert into order_details (delivery_address,payment_mode,product_id,quantity,status,user_name) values (?,?,?,?,?,?)]

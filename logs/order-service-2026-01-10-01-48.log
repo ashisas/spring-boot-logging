@@ -1,0 +1,11 @@
+2026-01-10 01:48:20 INFO  [http-nio-8080-exec-5] c.e.logging.service.PaymentService - Processing attempt:1 
+2026-01-10 01:48:20 INFO  [http-nio-8080-exec-5] c.e.logging.service.PaymentService - something
+2026-01-10 01:48:20 INFO  [http-nio-8080-exec-5] c.e.logging.service.PaymentService - Processing attempt:2 
+2026-01-10 01:48:20 INFO  [http-nio-8080-exec-5] c.e.logging.service.PaymentService - something
+2026-01-10 01:48:20 INFO  [http-nio-8080-exec-5] c.e.logging.service.PaymentService - Processing attempt:3 
+2026-01-10 01:48:20 INFO  [http-nio-8080-exec-5] c.e.logging.service.PaymentService - something
+2026-01-10 01:48:36 INFO  [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-10 01:48:36 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-10 01:48:36 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-10 01:48:36 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-10 01:48:36 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

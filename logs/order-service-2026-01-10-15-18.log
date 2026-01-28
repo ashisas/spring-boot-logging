@@ -1,0 +1,6 @@
+2026-01-10 15:18:38 INFO  [http-nio-8080-exec-1] c.e.logging.service.PaymentService - Processing attempt:1 
+2026-01-10 15:18:38 INFO  [http-nio-8080-exec-1] c.e.logging.service.PaymentService - something
+2026-01-10 15:18:38 INFO  [http-nio-8080-exec-1] c.e.logging.service.PaymentService - Processing attempt:2 
+2026-01-10 15:18:38 INFO  [http-nio-8080-exec-1] c.e.logging.service.PaymentService - something
+2026-01-10 15:18:38 INFO  [http-nio-8080-exec-1] c.e.logging.service.PaymentService - Processing attempt:3 
+2026-01-10 15:18:38 INFO  [http-nio-8080-exec-1] c.e.logging.service.PaymentService - something

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+    <!-- CONSOLE APPENDER (Print logs in terminal)-->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <!-- Encoder decides how the log message looks/ log message format-->
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss} %-5level [%thread] %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Daily Rolling File : Save logs to file -->
+    <appender name="DAILY_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+         <!--Tells Logback to create a new log file based on time (daily)-->
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <!--Log file name format-->
+            <!-- <fileNamePattern>logs/order-service-%d{yyyy-MM-dd}.log</fileNamePattern> -->
+            <fileNamePattern>logs/order-service-%d{yyyy-MM-dd-HH-mm}.log</fileNamePattern>
+            <!-- This controls the interval -->
+           <timeBasedFileNamingAndTriggeringPolicy
+                    class="ch.qos.logback.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy">
+                <interval>1</interval>
+            </timeBasedFileNamingAndTriggeringPolicy>
+            <!-- keeps logs for 30 files, After that older log file will delete automatically-->
+            <maxHistory>2</maxHistory>
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss} %-5level [%thread] %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="DAILY_FILE"/>
+    </root>
+
+</configuration>
